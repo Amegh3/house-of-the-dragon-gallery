@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥 House of the Dragon — Fire & Blood Celebration</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=IM+Fell+DW+Pica&display=swap" rel="stylesheet">
+
+<style>
+  /* === GENERAL THEME === */
+  body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top, #1a0000 0%, #000 100%);
+    color: #f5d67b;
+    font-family: 'Cinzel', serif;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  h1, h2 {
+    text-align: center;
+    color: #FFD700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #ff3300;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    margin-top: 60px;
+    animation: fireGlow 2s infinite alternate;
+  }
+
+  h2 {
+    margin-top: 10px;
+    font-size: 1.7rem;
+    color: #ff6347;
+  }
+
+  @keyframes fireGlow {
+    from { text-shadow: 0 0 10px #ff0000; }
+    to { text-shadow: 0 0 40px #FFD700; }
+  }
+
+  /* === INTRO PARAGRAPH === */
+  .intro {
+    max-width: 900px;
+    margin: 30px auto;
+    text-align: center;
+    font-family: 'IM Fell DW Pica', serif;
+    font-size: 1.3rem;
+    color: #E0D3C4;
+    line-height: 1.8;
+    padding: 0 20px;
+    background: rgba(10, 0, 0, 0.8);
+    border: 2px solid #FFD700;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+  }
+
+  /* === GALLERY GRID === */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 60px auto;
+    max-width: 1100px;
+    padding: 0 20px;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border: 2px solid #FFD700;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px rgba(255, 0, 0, 0.7), 0 0 70px rgba(255, 215, 0, 0.5);
+  }
+
+  /* === MISSION COMPLETE SECTION === */
+  .victory-section {
+    text-align: center;
+    margin: 80px auto;
+    max-width: 900px;
+    padding: 40px 30px;
+    border: 3px solid #FFD700;
+    border-radius: 15px;
+    background: rgba(10, 0, 0, 0.85);
+    box-shadow: 0 0 50px rgba(255, 0, 0, 0.6);
+  }
+
+  .victory-section p {
+    color: #E0D3C4;
+    font-family: 'IM Fell DW Pica', serif;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin: 20px 0;
+  }
+
+  .motto {
+    margin-top: 25px;
+    font-size: 1.5rem;
+    color: #ffb347;
+    text-shadow: 0 0 10px #ff3300;
+  }
+
+  /* === NONSTOP CELEBRATION EFFECT === */
+  canvas#celebrate {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    pointer-events: none;
+  }
+
+  /* === FOOTER === */
+  footer {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    font-size: 0.9rem;
+    background: rgba(0, 0, 0, 0.8);
+    border-top: 1px solid #FFD700;
+  }
+
+  @media (max-width: 700px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 1.3rem; }
+    .intro { font-size: 1rem; }
+  }
+</style>
+</head>
+
+<body>
+<canvas id="celebrate"></canvas>
+
+<h1>🔥 CONGRATULATIONS</h1>
+<h2>  The Vault Has Been Conquered </h2>
+
+<!-- GALLERY -->
+<div class="gallery">
+  <img src="1.jpeg" alt="Rhaenyra Targaryen">
+  <img src="2.jpeg" alt="Daemon Targaryen">
+  <img src="3.jpg" alt="Alicent Hightower">
+  <img src="4.jpeg" alt="Rhaenys Targaryen">
+  <img src="5.avif" alt="Otto Hightower">
+  <img src="6055215997267938235.jpg" alt="Aegon II">
+  <img src="7.jpg" alt="Baela Targaryen">
+  <img src="/Screenshot 2025-10-30 at 01-09-25 Instagram.png" alt="Viserys I">
+</div>
+
+<div class="victory-section">
+  <h1>🔥 The Reign of Fire & Blood Continues 🔥</h1>
+  <p>
+    Cyber Guardians of the Realm, your wisdom and fire have safeguarded the kingdom.  
+    The Dragon Vault stands open — its secrets reclaimed by those worthy of Fire and Blood.  
+    The banners of House Targaryen rise once more above King’s Landing.
+  </p>
+  <p>
+    Stand tall among legends, for your name shall be written in Valyrian flame.  
+    The King’s Hand invites you to the Red Keep to receive your <strong>Cyber Fealty Certificate</strong>.  
+  </p>
+  <div class="motto">“Fire Cannot Kill a Dragon.”</div>
+</div>
+
+
+
+<footer>🔥 For the Realm of Fire & Blood — Celebrating the Legacy of House Targaryen 🔥</footer>
+
+
+<!-- === CONFETTI SCRIPT === -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>
+function nonstopCelebration() {
+  const colors = ['#FFD700', '#ff0000', '#ffffff'];
+  const defaults = { spread: 360, ticks: 60, gravity: 0.6, startVelocity: 35, scalar: 0.9 };
+
+  setInterval(() => {
+    confetti(Object.assign({}, defaults, {
+      particleCount: Math.floor(Math.random() * 25 + 15),
+      origin: { x: Math.random(), y: Math.random() * 0.3 },
+      colors: colors
+    }));
+  }, 150);
+}
+nonstopCelebration();
+</script>
+
+</body>
+</html>
